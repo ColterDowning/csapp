@@ -36,5 +36,13 @@ int main() {
 
   size_t s = 8;
   show_bytes((byte_pointer) &s, sizeof(size_t));
+
+  int a = 0x12345678;
+  byte_pointer ap = (byte_pointer) &a;
+  show_bytes(ap, 1); // 78 on little endian machines, 12 on big endian
+  show_bytes(ap, 2); // 78 56 on little endian machines, 12 34 on big endian
+  show_bytes(ap, 3); // 78 56 34 on little endian machines, 12 34 56 on big endian
+
+
   return 0;
 }
