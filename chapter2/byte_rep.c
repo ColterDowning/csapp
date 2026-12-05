@@ -49,7 +49,7 @@ int main() {
   printf("\n");
   show_bytes((byte_pointer) string, 6); // Includes the "00" byte at the end of the array, indicating the end of the array
 
-  char *m = "mnopqr";
+  char *m = "abcdef";
   printf(" %s", m);
   printf("\n");
   show_bytes((byte_pointer) m, strlen(m)); // Shows the bytes of each char, since byte_pointer is a one byte pointer
